@@ -179,8 +179,6 @@ C:\Users\imene\TP4\obj\Debug\net10.0\compressed\62rs3om28u-{0}-2z0ns9nrw6-2z0ns9
 C:\Users\imene\TP4\obj\Debug\net10.0\compressed\8jgfs6ju9o-{0}-muycvpuwrr-muycvpuwrr.gz
 C:\Users\imene\TP4\obj\Debug\net10.0\compressed\pgiy5nip0u-{0}-87fc7y1x7t-87fc7y1x7t.gz
 C:\Users\imene\TP4\obj\Debug\net10.0\compressed\3175mrzlnq-{0}-mlv21k5csn-mlv21k5csn.gz
-C:\Users\imene\TP4\obj\Debug\net10.0\compressed\x8uju8blhn-{0}-n4n998zkjg-n4n998zkjg.gz
-C:\Users\imene\TP4\obj\Debug\net10.0\compressed\lh4obwbedw-{0}-n4n998zkjg-n4n998zkjg.gz
 C:\Users\imene\TP4\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\imene\TP4\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\imene\TP4\obj\Debug\net10.0\staticwebassets.development.json
@@ -192,3 +190,12 @@ C:\Users\imene\TP4\obj\Debug\net10.0\refint\TP4.dll
 C:\Users\imene\TP4\obj\Debug\net10.0\TP4.pdb
 C:\Users\imene\TP4\obj\Debug\net10.0\TP4.genruntimeconfig.cache
 C:\Users\imene\TP4\obj\Debug\net10.0\ref\TP4.dll
+C:\Users\imene\TP4\obj\Debug\net10.0\TP4.sourcelink.json
+C:\Users\imene\TP4\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+C:\Users\imene\TP4\obj\Debug\net10.0\EmbeddedAttribute.cs
+C:\Users\imene\TP4\obj\Debug\net10.0\ValidatableTypeAttribute.cs
+C:\Users\imene\TP4\obj\Debug\net10.0\scopedcss\Views\Shared\Nav_Bar.cshtml.rz.scp.css
+C:\Users\imene\TP4\obj\Debug\net10.0\compressed\nz5hpyfai0-{0}-b9228eflpl-b9228eflpl.gz
+C:\Users\imene\TP4\obj\Debug\net10.0\compressed\f5ea8j5sfu-{0}-2tj1sjhksk-2tj1sjhksk.gz
+C:\Users\imene\TP4\obj\Debug\net10.0\compressed\x8uju8blhn-{0}-mthzq3drnh-mthzq3drnh.gz
+C:\Users\imene\TP4\obj\Debug\net10.0\compressed\lh4obwbedw-{0}-mthzq3drnh-mthzq3drnh.gz
